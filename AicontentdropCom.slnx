@@ -1,0 +1,5 @@
+<Solution>
+    <Folder Name="/src/">
+        <Project Path="src/AicontentdropCom/AicontentdropCom.csproj" />
+    </Folder>
+</Solution>
